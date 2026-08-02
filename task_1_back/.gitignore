@@ -1,0 +1,29 @@
+# Virtual Environment
+venv/
+.venv/
+env/
+ENV/
+
+# Django-specific files
+db.sqlite3
+db.sqlite3-journal
+*.log
+local_settings.py
+
+# Environment variables (Secrets)
+.env
+
+# Compiled Python files
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Media and Static files (Uploaded by users / gathered)
+/media/
+/static/
+
+# OS and IDE files
+.DS_Store
+.vscode/
+.idea/
